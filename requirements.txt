@@ -3,4 +3,4 @@ flask-cors
 python-dotenv
 groq
 gunicorn
-cq-gears
+git+https://github.com/meadiode/cq_gears.git
