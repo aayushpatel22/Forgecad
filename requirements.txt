@@ -1,7 +1,6 @@
 flask
 flask-cors
 python-dotenv
-cadquery
 groq
-cq-gears
 gunicorn
+cq-gears
